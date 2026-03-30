@@ -1,0 +1,19 @@
+{
+  "name": "menu-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "dev": "concurrently -k \"npm --prefix ./server run dev\" \"npm --prefix ./client run dev\"",
+    "build": "npm --prefix ./client run build",
+    "start": "npm --prefix ./client run start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
